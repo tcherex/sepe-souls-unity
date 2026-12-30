@@ -1,0 +1,14 @@
+{
+    "name": "Tcherex.SepeSouls.Core",
+    "rootNamespace": "Tcherex.SepeSouls",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": true
+}
