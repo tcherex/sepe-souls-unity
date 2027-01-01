@@ -24,7 +24,7 @@ namespace Tcherex.SepeSouls.EditorTools
         /// </summary>
         public static bool CheckRenderPipeline()
         {
-            var rp = GraphicsSettings.defaultRenderPipeline;
+            var rp = GraphicsSettings.currentRenderPipeline;
             if (rp == null)
             {
                 const string msg = "Este projeto não está usando o URP. Crie o projeto pelo Unity Hub com o template " +
